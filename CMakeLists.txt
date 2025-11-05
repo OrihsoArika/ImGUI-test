@@ -32,6 +32,10 @@ set(IMGUI_SOURCES
     ${IMGUI_DIR}/imgui_impl_opengl2.cpp
 )
 
+set(MY_SOURCES
+  ${SRC_DIR}/shader_handling.cpp
+)
+
 set(ALL_SOURCES ${PROJECT_SOURCES} ${IMGUI_SOURCES})
 
 add_executable(example_sdl2_opengl2 ${ALL_SOURCES})
